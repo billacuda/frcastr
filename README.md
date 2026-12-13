@@ -300,3 +300,12 @@ raw readings, aggregates and records are kept before the background services rol
 ## Version history
 
 See [CHANGELOG.md](CHANGELOG.md).
+
+## License
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/billacuda-works-dark.png">
+  <img src=".github/assets/billacuda-works-light.png" alt="Billacuda Works" width="160">
+</picture>
+
+frcastr is made by Billacuda Works and licensed under the [MIT License](LICENSE).

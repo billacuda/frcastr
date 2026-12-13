@@ -2,6 +2,13 @@
 
 All notable changes to frcastr are documented here.
 
+## [Unreleased]
+
+### ⚙️ Changed
+
+- **Publisher.** frcastr is now published by Billacuda Works: the copyright line, the file details
+  of every exe and dll, and the README.
+
 ## [0.15.3] - 2026-11-21
 
 ### 🛠️ Fixed
